@@ -1,0 +1,19 @@
+# YOLOv11s classification - default augmentations
+task: classify
+
+model: yolo11s-cls.pt
+data: ${DATASET_DSTDIR}
+imgsz: 224
+epochs: 100
+batch: -1
+patience: 50
+device: auto
+workers: 4
+project: knee-oa
+name: y11s-default-224
+seed: 42
+pretrained: true
+
+augment: true
+erasing: 0.4
+fliplr: 0.5

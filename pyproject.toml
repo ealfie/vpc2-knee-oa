@@ -1,0 +1,29 @@
+[project]
+name = "vpc2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "albumentationsx>=2.0.12",
+    "altair>=5.5.0",
+    "coloredlogs>=15.0.1",
+    "focal-loss-torch>=0.1.2",
+    "ipykernel>=7.0.1",
+    "jsonargparse[signatures]>=4.42.0",
+    "kaggle>=1.7.4.5",
+    "kagglehub>=0.3.13",
+    "kaleido>=1.2.0",
+    "lightning[extra]>=2.5.5",
+    "marimo>=0.17.6",
+    "matplotlib>=3.10.7",
+    "notebook>=7.4.7",
+    "optuna-integration[pytorch-lightning]>=4.5.0",
+    "plotly>=6.4.0",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "timm>=1.0.20",
+    "torch>=2.9.0",
+    "ultralytics>=8.3.218",
+    "wandb>=0.22.2",
+]

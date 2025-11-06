@@ -53,7 +53,7 @@ for cfg in "${cfgs[@]}"; do
   echo "Evaluating: ${exp_name}"
   uv run python3 evaluate_yolo_model.py \
     --model-train-dir "${run_dir}" \
-    --data_dir "${TEST_SPLIT_DIR}"
+    --test_data_dir "${TEST_SPLIT_DIR}"
 
   echo
 done
